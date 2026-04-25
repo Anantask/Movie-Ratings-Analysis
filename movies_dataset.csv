@@ -1,0 +1,107 @@
+Title,Year,Genre,Director,Budget,Revenue,Rating
+The Shawshank Redemption,1994,Drama,Frank Darabont,25000000,16000000,9.3
+The Godfather,1972,Crime,Francis Ford Coppola,6000000,245066411,9.2
+The Dark Knight,2008,Action,Christopher Nolan,185000000,1004558444,9.0
+Schindler's List,1993,Drama,Steven Spielberg,22000000,321306305,8.9
+The Lord of the Rings: The Return of the King,2003,Fantasy,Peter Jackson,94000000,1119929521,8.9
+Pulp Fiction,1994,Crime,Quentin Tarantino,8000000,213928762,8.9
+12 Angry Men,1957,Drama,Sidney Lumet,350000,1300000,8.9
+The Good the Bad and the Ugly,1966,Western,Sergio Leone,1200000,38900000,8.8
+Forrest Gump,1994,Drama,Robert Zemeckis,55000000,678226133,8.8
+Fight Club,1999,Drama,David Fincher,63000000,101200000,8.8
+Inception,2010,Sci-Fi,Christopher Nolan,160000000,836836967,8.7
+The Lord of the Rings: The Fellowship of the Ring,2001,Fantasy,Peter Jackson,93000000,871530324,8.8
+The Matrix,1999,Sci-Fi,Lana Wachowski,63000000,463517383,8.7
+Goodfellas,1990,Crime,Martin Scorsese,25000000,46836394,8.7
+One Flew Over the Cuckoo's Nest,1975,Drama,Milos Forman,3000000,108981275,8.7
+Interstellar,2014,Sci-Fi,Christopher Nolan,165000000,701729206,8.6
+Se7en,1995,Thriller,David Fincher,33000000,327311859,8.6
+The Silence of the Lambs,1991,Thriller,Jonathan Demme,19000000,272742922,8.6
+City of God,2002,Crime,Fernando Meirelles,3300000,30600000,8.6
+Saving Private Ryan,1998,War,Steven Spielberg,70000000,481840909,8.6
+The Green Mile,1999,Drama,Frank Darabont,60000000,286801374,8.6
+The Lion King,1994,Animation,Roger Allers,45000000,968483777,8.5
+Back to the Future,1985,Sci-Fi,Robert Zemeckis,19000000,381109762,8.5
+The Departed,2006,Crime,Martin Scorsese,90000000,290539142,8.5
+Parasite,2019,Thriller,Bong Joon-ho,11400000,258773455,8.5
+Whiplash,2014,Drama,Damien Chazelle,3300000,49000000,8.5
+Gladiator,2000,Action,Ridley Scott,103000000,457640427,8.5
+The Prestige,2006,Thriller,Christopher Nolan,40000000,109676311,8.5
+American History X,1998,Drama,Tony Kaye,20000000,23875127,8.5
+The Pianist,2002,Drama,Roman Polanski,35000000,120069923,8.5
+Avengers: Endgame,2019,Action,Anthony Russo,356000000,2797800564,8.4
+Spirited Away,2001,Animation,Hayao Miyazaki,19000000,395802980,8.6
+Joker,2019,Crime,Todd Phillips,55000000,1074251311,8.4
+WALL-E,2008,Animation,Andrew Stanton,180000000,521311860,8.4
+The Lord of the Rings: The Two Towers,2002,Fantasy,Peter Jackson,94000000,926284377,8.7
+Alien,1979,Sci-Fi,Ridley Scott,11000000,104931801,8.4
+Memento,2000,Thriller,Christopher Nolan,9000000,39723096,8.4
+Indiana Jones and the Raiders of the Lost Ark,1981,Adventure,Steven Spielberg,18000000,389925971,8.4
+Django Unchained,2012,Western,Quentin Tarantino,100000000,425368238,8.4
+Apocalypse Now,1979,War,Francis Ford Coppola,31500000,83471511,8.4
+Heat,1995,Crime,Michael Mann,60000000,187436818,8.3
+Braveheart,1995,War,Mel Gibson,72000000,210409945,8.3
+The Usual Suspects,1995,Crime,Bryan Singer,6000000,23341568,8.5
+Toy Story,1995,Animation,John Lasseter,30000000,373554033,8.3
+The Shining,1980,Horror,Stanley Kubrick,19000000,44017374,8.4
+Full Metal Jacket,1987,War,Stanley Kubrick,30000000,46357676,8.3
+2001: A Space Odyssey,1968,Sci-Fi,Stanley Kubrick,10500000,56954992,8.3
+Oldboy,2003,Thriller,Park Chan-wook,3000000,15000000,8.4
+Casino,1995,Crime,Martin Scorsese,52000000,116112375,8.2
+Terminator 2: Judgment Day,1991,Action,James Cameron,102000000,520881154,8.5
+Gravity,2013,Sci-Fi,Alfonso Cuaron,100000000,723192705,7.7
+The Wolf of Wall Street,2013,Drama,Martin Scorsese,100000000,392000694,8.2
+Mad Max: Fury Road,2015,Action,George Miller,150000000,378858340,8.1
+The Grand Budapest Hotel,2014,Comedy,Wes Anderson,25000000,172000000,8.1
+Inglourious Basterds,2009,War,Quentin Tarantino,70000000,321455689,8.3
+No Country for Old Men,2007,Crime,Joel Coen,25000000,171627166,8.2
+There Will Be Blood,2007,Drama,Paul Thomas Anderson,25000000,76217396,8.2
+Gone with the Wind,1939,Drama,Victor Fleming,3977000,402352579,8.1
+Casablanca,1942,Drama,Michael Curtiz,950000,10462500,8.5
+Sunset Boulevard,1950,Drama,Billy Wilder,1750000,5000000,8.4
+Rear Window,1954,Thriller,Alfred Hitchcock,1000000,36600000,8.5
+Psycho,1960,Horror,Alfred Hitchcock,806947,32000000,8.5
+Vertigo,1958,Thriller,Alfred Hitchcock,2479000,7300000,8.3
+Chinatown,1974,Crime,Roman Polanski,6000000,29200000,8.2
+Network,1976,Drama,Sidney Lumet,3800000,23687796,8.1
+Blade Runner,1982,Sci-Fi,Ridley Scott,28000000,41600000,8.1
+Star Wars: Episode IV - A New Hope,1977,Sci-Fi,George Lucas,11000000,775398007,8.6
+Star Wars: The Empire Strikes Back,1980,Sci-Fi,George Lucas,18000000,547969004,8.7
+Jurassic Park,1993,Sci-Fi,Steven Spielberg,63000000,1029153882,8.1
+Titanic,1997,Drama,James Cameron,200000000,2187425379,7.9
+The Avengers,2012,Action,Joss Whedon,220000000,1519557910,8.0
+Iron Man,2008,Action,Jon Favreau,140000000,585174222,7.9
+Deadpool,2016,Action,Tim Miller,58000000,783112979,8.0
+Black Panther,2018,Action,Ryan Coogler,200000000,1346739107,7.3
+Coco,2017,Animation,Lee Unkrich,175000000,807082196,8.4
+Finding Nemo,2003,Animation,Andrew Stanton,94000000,940335536,8.1
+Up,2009,Animation,Pete Docter,175000000,735099082,8.2
+Inside Out,2015,Animation,Pete Docter,175000000,857611174,8.1
+The Incredibles,2004,Animation,Brad Bird,92000000,631636037,8.0
+Ratatouille,2007,Animation,Brad Bird,150000000,623726085,8.0
+Monsters Inc,2001,Animation,Pete Docter,115000000,577425734,8.1
+A Bugs Life,1998,Animation,John Lasseter,120000000,363398565,7.2
+Toy Story 3,2010,Animation,Lee Unkrich,200000000,1066969703,8.3
+The Dark Knight Rises,2012,Action,Christopher Nolan,250000000,1081041287,8.4
+Batman Begins,2005,Action,Christopher Nolan,150000000,374218673,8.2
+Dunkirk,2017,War,Christopher Nolan,150000000,527017985,7.9
+Tenet,2020,Sci-Fi,Christopher Nolan,200000000,365300000,7.3
+Once Upon a Time in the West,1968,Western,Sergio Leone,5000000,15000000,8.5
+The Hateful Eight,2015,Western,Quentin Tarantino,44000000,155760117,7.8
+Kill Bill Vol 1,2003,Action,Quentin Tarantino,30000000,180949000,8.1
+Kill Bill Vol 2,2004,Action,Quentin Tarantino,30000000,152159461,8.0
+Reservoir Dogs,1992,Crime,Quentin Tarantino,1200000,2832029,8.3
+Eternal Sunshine of the Spotless Mind,2004,Sci-Fi,Michel Gondry,20000000,72258126,8.3
+Her,2013,Sci-Fi,Spike Jonze,23000000,48258979,8.0
+Lost in Translation,2003,Drama,Sofia Coppola,4000000,119700000,7.7
+The Truman Show,1998,Drama,Peter Weir,60000000,264118201,8.1
+American Beauty,1999,Drama,Sam Mendes,15000000,356296601,8.3
+A Beautiful Mind,2001,Drama,Ron Howard,58000000,313542341,8.2
+Good Will Hunting,1997,Drama,Gus Van Sant,10000000,225933435,8.3
+Dead Poets Society,1989,Drama,Peter Weir,16400000,235860116,8.1
+Rain Man,1988,Drama,Barry Levinson,25000000,354825435,7.9
+Rocky,1976,Drama,John G. Avildsen,1100000,225000000,8.1
+Raging Bull,1980,Drama,Martin Scorsese,18000000,23402427,8.2
+Taxi Driver,1976,Crime,Martin Scorsese,1300000,28262574,8.2
+Mean Streets,1973,Crime,Martin Scorsese,500000,750000,7.2
+The Irishman,2019,Crime,Martin Scorsese,159000000,7949725,7.8
